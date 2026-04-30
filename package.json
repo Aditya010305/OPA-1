@@ -8,9 +8,17 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "description": "",
   "dependencies": {
     "axios": "^1.15.2",
     "express": "^5.2.1"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Aditya010305/OPA-1.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Aditya010305/OPA-1/issues"
+  },
+  "homepage": "https://github.com/Aditya010305/OPA-1#readme",
+  "description": ""
 }
